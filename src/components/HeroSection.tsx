@@ -1,7 +1,8 @@
 import { ArrowDown, Droplets } from 'lucide-react';
+import heroFlowingWater from '../assets/images/hero_flowing_water_1797057049854.jpg';
 import { HERO_METRICS } from '../data/waterData';
 
-const HERO_IMAGE = '/src/assets/images/hero_flowing_water_1797057049854.jpg';
+const HERO_IMAGE = heroFlowingWater;
 
 export function HeroSection() {
   return (

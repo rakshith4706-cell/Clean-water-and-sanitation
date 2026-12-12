@@ -19,12 +19,16 @@ import {
   IMPORTANCE_CARDS,
   PRACTICAL_SOLUTIONS,
 } from '../data/waterData';
+import cleanWaterImg from '../assets/images/clean_water_drinking_1797057048384.jpg';
+import jalJeevanImg from '../assets/images/jal_jeevan_tap_water_1797057051720.jpg';
+import rainwaterImg from '../assets/images/rainwater_harvesting_1797057049593.jpg';
+import swachhBharatImg from '../assets/images/swachh_bharat_cleanliness_1797057050362.jpg';
 import { MediaFrame } from './MediaFrame';
 
-const CLEAN_WATER_IMG = '/src/assets/images/clean_water_drinking_1797057048384.jpg';
-const RAINWATER_IMG = '/src/assets/images/rainwater_harvesting_1797057049593.jpg';
-const JAL_JEEVAN_IMG = '/src/assets/images/jal_jeevan_tap_water_1797057051720.jpg';
-const SWACHH_BHARAT_IMG = '/src/assets/images/swachh_bharat_cleanliness_1797057050362.jpg';
+const CLEAN_WATER_IMG = cleanWaterImg;
+const RAINWATER_IMG = rainwaterImg;
+const JAL_JEEVAN_IMG = jalJeevanImg;
+const SWACHH_BHARAT_IMG = swachhBharatImg;
 
 function ImportanceIcon({ name }: { name: 'droplets' | 'sparkles' | 'shield' | 'leaf' }) {
   const cls = 'w-6 h-6 text-[#0284C7]';
