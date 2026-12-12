@@ -1,0 +1,6 @@
+{
+  "name": "Clean Water and Sanitation – SDG 6",
+  "description": "An interactive educational website raising awareness about clean drinking water, proper sanitation, hygiene, water conservation, and UN Sustainable Development Goal 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
